@@ -35,7 +35,7 @@ Man kan skippa ett ord
 > erike: !skippa <br/>
 > ladder: Lösningen var VANTRIVAS. Nästa är PUSSGRUKA <br/>
 
-Alla ser samma kedja av ord
+Alla löser samma kedja av ord, även om alla inte alltid är på samma ord. På så sätt får ingen mer eller mindre svåra ord än andra.
 
 > erike: !gemig <br/>
 > ladder: DATORSPLE <br/>
@@ -75,6 +75,13 @@ Poängen återställs måndag morgon kl 8. Poängen räknas alltså under en hel
 Alternativt har man poängen dagligen.
 
 Antingen kan man be om nuvarande poängställning, eller så håller vi ställningen hemlig tills det återställs.
+
+Man skulle också även kunna hålla exakta poängen hemlig, men säga åt varje person plats man har i poängställningen.
+
+> erike: !gemig <br/>
+> ladder: DATORSPLE <br/>
+> erike: SPELDATOR <br/>
+> ladder: Korrekt! Du har nu plats 3. Nästa är VANTRIVSA <br/>
 
 ## Lagring
 All poängställning och var man är i nian måste persisteras.
