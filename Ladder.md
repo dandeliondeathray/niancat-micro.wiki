@@ -65,6 +65,8 @@ Om ett ord har flera lösningar så måste alla lösningar hittas:
 ## Interaktion
 Alla interaktion sker i privat-meddelande. Boten svarar inte på något kommando i någon publik kanal.
 
+Vi ska inte räkna med att alla kommer delta. Bara personer som deltar, genom att hämta ett ord, finns med i poängresultatet.
+
 ## Poängsättning
 En poäng för varje lösning. Två minuspoäng för varje skippat ord.
 
@@ -77,4 +79,7 @@ Antingen kan man be om nuvarande poängställning, eller så håller vi ställni
 ## Lagring
 All poängställning och var man är i nian måste persisteras.
 
+## Pusselkedja
+Alla löser samma ord. Pusselkedjan skulle kunna vara pseudoslumpmässig. När kedjan återställs, t.ex. varje måndag morgon kl 8, så väljs ett slumpfrö ut. Vi använder någon algoritm för att generera en deterministisk kedja ord från det slumpfröet. 
 
+Då skulle man potentiellt kunna lagra bara slumpfröet, och hur många ord man har löst/skippat för varje spelare. Sedan kan kedjan återskapas, om det behövs.
