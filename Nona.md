@@ -6,7 +6,7 @@ Man ska även kunna skippa en nian, utifall att man får ett konstigt ord som ä
 Om man håller poäng så bör man då få extra minuspoäng. Eller så får man bara ett visst antal varje dag. Helst ser jag att man får extra minuspoäng, för annars måste man hålla koll på hur många skippade nian man har för en given dag.
 
 ## Hur den kommer fungera
-Vi kallar boten för "ladder" tills vidare.
+Boten heter Nona.
 
 Erik hämtar pusslet och löser en:
 
