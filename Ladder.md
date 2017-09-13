@@ -83,6 +83,13 @@ Man skulle också även kunna hålla exakta poängen hemlig, men säga åt varje
 > erike: SPELDATOR <br/>
 > ladder: Korrekt! Du har nu plats 3. Nästa är VANTRIVSA <br/>
 
+Ett alternativ till att skippa ord är att ge ledtrådar.
+Från sandell:
+
+> Eller så har man typ 3p för fullt ord. 1 med en ledtråd. 0med båda ledtrådarna och -5 om man skippar
+> 
+> Jag gillar det lite för jag gillade Advent of Codes fina scoreboard med Guldstjärnor för komplett lösning, silver för ena och grå plutt för ingen, per dag. Fast nu per ord då.
+
 ## Lagring
 All poängställning och var man är i nian måste persisteras.
 
