@@ -35,4 +35,46 @@ Man kan skippa ett ord
 > erike: !skippa <br/>
 > ladder: Lösningen var VANTRIVAS. Nästa är PUSSGRUKA <br/>
 
+Alla ser samma kedja av ord
+
+> erike: !gemig <br/>
+> ladder: DATORSPLE <br/>
+
+> sandell: !gemig <br/>
+> ladder: DATORSPLE <br/>
+> sandell: DATORSPEL <br/>
+> ladder: Korrekt! Nästa är VANTRIVSA <br/>
+
+> erike: !gemig <br/>
+> ladder: DATORSPLE <br/>
+> erike: SPELDATOR <br/>
+> ladder: Korrekt! Nästa är VANTRIVSA <br/>
+
+Om ett ord har flera lösningar så måste alla lösningar hittas:
+
+> erike: !gemig <br/>
+> ladder: DATORSPLE <br/>
+> ladder: !! Det finns två lösningar !! <br/>
+> erike: SPELDATOR <br/>
+> ladder: Korrekt, 1 av 2 ord hittat. <br/>
+> erike: !gemig <br/>
+> erike: DATORSPLE <br/>
+> erike: REPSOLDAT <br/>
+> ladder: Korrekt! Nästa är VANTRIVSA. <br/>
+
+## Interaktion
+Alla interaktion sker i privat-meddelande. Boten svarar inte på något kommando i någon publik kanal.
+
+## Poängsättning
+En poäng för varje lösning. Två minuspoäng för varje skippat ord.
+
+Poängen återställs måndag morgon kl 8. Poängen räknas alltså under en hel vecka.
+
+Alternativt har man poängen dagligen.
+
+Antingen kan man be om nuvarande poängställning, eller så håller vi ställningen hemlig tills det återställs.
+
+## Lagring
+All poängställning och var man är i nian måste persisteras.
+
 
