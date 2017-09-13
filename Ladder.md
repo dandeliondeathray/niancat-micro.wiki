@@ -90,6 +90,11 @@ Från sandell:
 > 
 > Jag gillar det lite för jag gillade Advent of Codes fina scoreboard med Guldstjärnor för komplett lösning, silver för ena och grå plutt för ingen, per dag. Fast nu per ord då.
 
+Man kan också räkna hur lång tid en person tar på sig att lösa nian. Då måste man ha det så att man bara får nästa nia när man ber om det. 
+
+## Veckans bajsord
+Sandell föreslog att ha veckans bajsord. Det är det ord som varit mest jobbigt att lösa. T.ex. baserat på hur många försök folk gör totalt, eller hur lång tid det tagit.
+
 ## Lagring
 All poängställning och var man är i nian måste persisteras.
 
