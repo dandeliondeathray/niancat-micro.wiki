@@ -8,11 +8,11 @@ Each message has a `type` field, which uniquely identifies the fields present in
 # Topics
 These are the topics in Kafka.
 
-- **nona.source.<team>.<user id>**
+- **nona.source.\<team\>.\<user id\>**
 
     All events sourced from the user is stored here. In
 
-- **nona.chat.<team>.<user id>**
+- **nona.chat.\<team\>.\<user id\>**
 
     All events are sent to the Slack integration.
 
